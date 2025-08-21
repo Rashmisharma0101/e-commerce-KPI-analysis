@@ -1,4 +1,4 @@
-# e-commerce-KPI-analysis
+# E-COMMERCE-KPI-ANALYSIS
 ## Project Overview
 The goal was to design a **KPI dashboard** that tracks and visualizes key performance metrics for  e-commerce. The dashboard helps stakeholders monitor performance, identify trends, and make data-driven decisions.
 
